@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="176" viewBox="0 0 900 176" role="img" aria-label="$ whoami">
+<rect x="1" y="1" width="898" height="174" rx="10" fill="#130e18" stroke="#48243b"/>
+<circle cx="22" cy="23" r="4" fill="#ff527c"/><circle cx="36" cy="23" r="4" fill="#d65c94"/><circle cx="50" cy="23" r="4" fill="#a66ac7"/>
+<text x="70" y="28" font-family="monospace" font-size="15" fill="#ffa4c5">$ whoami</text>
+<path d="M16 41h868" stroke="#48243b"/>
+<text x="24" y="67" font-family="monospace" font-size="16" fill="#f58caf">Twis1d / Nguyễn Tuấn Dũng</text><text x="24" y="96" font-family="monospace" font-size="16" fill="#e4c9dc">Minecraft server owner and creator of Chilloria</text><text x="24" y="125" font-family="monospace" font-size="16" fill="#e4c9dc">Plugin configuration · Performance tuning · Vietnamese localization</text><text x="24" y="154" font-family="monospace" font-size="16" fill="#e4c9dc">I design custom gameplay systems and server interfaces.</text>
+</svg>
