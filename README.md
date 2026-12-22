@@ -1,56 +1,28 @@
 <div align="center">
 
-# 🌸 Nguyễn Tuấn Dũng
-### ✦ Founder of Chilloria ✦
+<img src="./assets/banner.svg" alt="Chilloria pixel banner" width="100%"/>
 
-`Minecraft Server Developer` • `Server Owner` • `Creator`
+# Nguyễn Tuấn Dũng
 
-![Visitors](https://komarev.com/ghpvc/?username=Twis1d&color=ff69b4&style=flat-square)
+**Twis1d · Minecraft Server Owner & Creator**
+
+`Survival` · `Server Development` · `Community`
 
 </div>
 
----
+<img src="./assets/about.svg" alt="About me terminal panel" width="100%"/>
 
-## 🌸 About Me
+<img src="./assets/tools.svg" alt="Tools and interests" width="100%"/>
 
-Hey! I'm **Dũng**, also known as **Twis1d**.  
-I'm the creator of **Chilloria**, a Minecraft server focused on immersive survival, custom systems, and a unique player experience.
-
-- 🎮 Minecraft Server Developer & Owner
-- ⚙️ Plugin Configuration & Server Optimization
-- 💻 Java, YAML, Linux & Minecraft APIs
-- 🛡️ Server Security & Anti-Cheat Configuration
-- ✨ Building custom gameplay systems and interfaces
-
----
-
-## 🌌 My Project
-
-### 🌸 Chilloria
-A Minecraft experience crafted with a distinctive aesthetic.
-
-- Custom survival systems
-- Optimized server performance
-- Gradient-themed interfaces
-- Vietnamese localization
-- Custom plugins and gameplay mechanics
-
----
-
-## 🛠️ Tech Stack
-
-![Java](https://img.shields.io/badge/Java-FF69B4?style=for-the-badge&logo=openjdk&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-8B5CF6?style=for-the-badge&logo=linux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-EC4899?style=for-the-badge&logo=git&logoColor=white)
-![Minecraft](https://img.shields.io/badge/Minecraft-16A34A?style=for-the-badge&logo=minecraft&logoColor=white)
+<img src="./assets/projects.svg" alt="Chilloria project" width="100%"/>
 
 ---
 
 <div align="center">
 
-### 🌸 Chilloria
-*Crafting worlds. Building systems. Creating experiences.*
+**🌸 Chilloria**
 
-**Made by Twis1d**
+`Built by Twis1d`
 
 </div>
+
